@@ -1,6 +1,6 @@
 // FUNCIO DE EXPRESION A CONVERTIR
 let suma = function(a,b){
-    return a + b + c
+    return a + b 
 }
 
 // FUNCION ARROW
